@@ -1,0 +1,9 @@
+{
+  "repo": "BenchTasksCollv4",
+  "total_records": 480,
+  "shards": [
+    "part_000.json",
+    "part_001.json",
+    "part_002.json"
+  ]
+}

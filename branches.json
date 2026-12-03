@@ -1,0 +1,129 @@
+{
+  "repo": "BenchTasksCollv4",
+  "branches": [
+    {
+      "name": "main",
+      "latest_commit": "eb25c80968c1"
+    },
+    {
+      "name": "dev/fan-dev",
+      "latest_commit": "eb25c80968c1",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/gyy",
+      "latest_commit": "df1e72aef353",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/haoze",
+      "latest_commit": "305052d0100d",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/jl_dev",
+      "latest_commit": "65bc48aae344",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/junteng_dev",
+      "latest_commit": "a147d01e13e4",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/junxian_dev",
+      "latest_commit": "78449b27f2d2",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/lueyang-dev",
+      "latest_commit": "ca008dadabc4",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/lv",
+      "latest_commit": "50327a233c8e",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/ruige",
+      "latest_commit": "314c396b86e0",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/wenshuo-dev",
+      "latest_commit": "f372b04046d3",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/xiaochen_dev",
+      "latest_commit": "b5a14c642ec0",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/yuxuan-dev",
+      "latest_commit": "0b1a3463686a",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/yuzhen-dev",
+      "latest_commit": "f8d2ce177c47",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/zhaochen",
+      "latest_commit": "b03d1462f0ac",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/mengqi-dev",
+      "latest_commit": "2a39fb2f2902",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/shuyu-dev",
+      "latest_commit": "eb178877fa9f",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/tianhao-dev",
+      "latest_commit": "dd6373fb28b7",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/weilin-dev",
+      "latest_commit": "943915ac6622",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/xinyi-dev",
+      "latest_commit": "46685a62b9c1",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/yangfan-dev",
+      "latest_commit": "04b1fa41963e",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/zhenyu-dev",
+      "latest_commit": "642796697411",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/kaiwen-dev",
+      "latest_commit": "a8dd99a8a905",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/qing-dev",
+      "latest_commit": "5a5d0b3e06d9",
+      "tasks_added": 20
+    },
+    {
+      "name": "dev/siyuan-dev",
+      "latest_commit": "04a90c7379f9",
+      "tasks_added": 20
+    }
+  ]
+}
