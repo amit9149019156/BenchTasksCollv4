@@ -1,0 +1,1 @@
+{"task_id": "BT4-0867", "name": "agile-vault", "developer": "minglu-dev1", "branch": "dev/minglu-dev1/incoming", "tier": "L", "standard": "case-throughput", "requirement_ref": "requirements/acceptance/scoring.md#case-throughput", "cases": 36, "runtime_sec": 510, "files": {"docs/task.md": true, "evaluation/main.py": true, "solution/main.py": true}, "commit_sha": "c6a3d97"}
